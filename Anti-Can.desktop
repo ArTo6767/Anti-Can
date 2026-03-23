@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Anti-Can
+Comment=Anti-Mehcan E-kilit Programı.
+Exec=bash -c "while true; do wineserver -k; pkill -9 -f TeacherMan; sleep 0.5; done"
+Icon=security-high
+Terminal=true
+Type=Application
